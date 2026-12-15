@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B1020'/%3E%3Cpath d='M5 18c0-7 5-12 12-12s11 5 11 11c0 3-2 5-5 5h-3l-2 4h-4l1-4c-6 0-10-1-10-4z' fill='%23A78BFA'/%3E%3Cpath d='M17 6c6 0 11 5 11 11 0 3-2 5-5 5h-3z' fill='%237DD3FC'/%3E%3C/svg%3E">
+<title>Brain regions for Cumulative Quiz 2</title>
+<meta name="description" content="Four study videos: what each brain region does, what it talks to, and what is lost without it.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Brain regions for Cumulative Quiz 2">
+<meta property="og:description" content="Four study videos: what each region does, what it talks to, and what is lost without it.">
+<meta property="og:image" content="https://contofalskyr.github.io/brain-regions-quiz/img/case-files.jpg">
+<style>
+  :root {
+    --night: #0B1020; --panel: #141C33; --lift: #1B2543; --edge: #2A3658;
+    --ink: #EEF2FF; --soft: #A8B3D1; --sky: #7DD3FC; --warm: #FDE68A;
+    --serif: ui-serif, "New York", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--night); color: var(--ink);
+    font: 17px/1.55 var(--sans);
+    background-image: radial-gradient(90rem 40rem at 30% -10rem, #1B2647 0%, rgba(27, 38, 71, 0) 70%);
+    background-repeat: no-repeat;
+  }
+  main { max-width: 47rem; margin: 0 auto; padding: 0 1.15rem 4rem; }
+  header { padding: 2.6rem 0 0.4rem; }
+  h1 {
+    font: 600 clamp(2.15rem, 8.4vw, 3.5rem)/1.04 var(--serif);
+    letter-spacing: -0.015em; margin: 0 0 0.9rem; text-wrap: balance;
+  }
+  .lede { color: var(--soft); font-size: 1.08rem; max-width: 34rem; margin: 0; }
+  section { margin-top: 3.4rem; }
+  h2 { font: 600 1.62rem/1.15 var(--serif); letter-spacing: -0.01em; margin: 0 0 0.5rem; text-wrap: balance; }
+  h3 { font: 600 1.22rem/1.2 var(--serif); margin: 2.4rem 0 0.4rem; }
+  p { margin: 0 0 1rem; max-width: 38rem; }
+  .about { color: var(--soft); }
+  .about b { color: var(--ink); font-weight: 600; }
+  a { color: var(--sky); text-underline-offset: 0.18em; }
+
+  .player { margin-top: 1.1rem; }
+  video {
+    display: block; width: 100%; aspect-ratio: 16 / 9; background: #05070E;
+    border-radius: 14px; border: 1px solid var(--edge);
+  }
+  .tools { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 0.7rem; flex-wrap: wrap; }
+  .speed { display: inline-flex; background: var(--panel); border: 1px solid var(--edge); border-radius: 999px; padding: 3px; }
+  .speed button {
+    font: 600 0.9rem/1 var(--sans); color: var(--soft); background: none; border: 0; border-radius: 999px;
+    padding: 0.5rem 0.78rem; min-width: 3.1rem; cursor: pointer; font-variant-numeric: tabular-nums;
+  }
+  .speed button[aria-pressed="true"] { background: var(--sky); color: #06202E; }
+  .save { font-size: 0.95rem; }
+
+  .parts { margin-top: 0.9rem; border-top: 1px solid var(--edge); }
+  .parts summary {
+    cursor: pointer; padding: 0.85rem 0; font-weight: 600; color: var(--ink); list-style: none;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .parts summary::-webkit-details-marker { display: none; }
+  .parts summary::after { content: "show"; font-weight: 500; font-size: 0.9rem; color: var(--soft); }
+  .parts[open] summary::after { content: "hide"; }
+  .parts ol { list-style: none; margin: 0 0 0.4rem; padding: 0; display: grid; gap: 6px; }
+  .parts button {
+    width: 100%; display: flex; gap: 0.85rem; align-items: baseline; text-align: left; cursor: pointer;
+    font: 500 1rem/1.3 var(--sans); color: var(--ink);
+    background: var(--panel); border: 1px solid transparent; border-left: 4px solid var(--c);
+    border-radius: 8px; padding: 0.72rem 0.8rem;
+  }
+  .parts .t { color: var(--soft); font-variant-numeric: tabular-nums; min-width: 2.9rem; font-size: 0.92rem; }
+  .parts button.now { background: var(--lift); border-color: var(--c); }
+  .parts button.now .t { color: var(--ink); }
+  @media (hover: hover) { .parts button:hover { background: var(--lift); } }
+
+  figure { margin: 1.1rem 0 0; }
+  figure img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--edge); }
+  figcaption { color: var(--soft); font-size: 0.95rem; margin-top: 0.6rem; }
+
+  .notes { margin-top: 3.6rem; padding-top: 1.4rem; border-top: 1px solid var(--edge); color: var(--soft); font-size: 0.95rem; }
+  .notes p { margin-bottom: 0.7rem; }
+
+  :focus-visible { outline: 3px solid var(--sky); outline-offset: 2px; }
+  @media (max-width: 560px) {
+    video { border-radius: 0; border-left: 0; border-right: 0; width: calc(100% + 2.3rem); margin-left: -1.15rem; }
+  }
+  @media (min-width: 700px) { .parts ol { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Brain regions for Cumulative Quiz 2</h1>
+    <p class="lede">What each region does, what it talks to, and what is lost without it. Four videos cover the same material, with captions on screen.</p>
+  </header>
+
+  <section id="case-files">
+    <h2>Start with Case Files</h2>
+    <p class="about">Eight short cases. Each one tells you what the person can no longer do. Name the region before the map lights up. <b>12 min 46 s</b>, and the full recap starts at 5:50.</p>
+    
+      <div class="player" data-video="case-files">
+        <video controls playsinline preload="metadata" poster="img/case-files.jpg" aria-label="Case Files">
+          <source src="videos/case-files.mp4" type="video/mp4">
+          Your browser cannot play this video. <a href="videos/case-files.mp4">Open the file</a> instead.
+        </video>
+        <div class="tools">
+          <div class="speed" role="group" aria-label="Playback speed">
+            <button type="button" data-rate="1" aria-pressed="true">1×</button>
+            <button type="button" data-rate="1.25" aria-pressed="false">1.25×</button>
+            <button type="button" data-rate="1.5" aria-pressed="false">1.5×</button>
+            <button type="button" data-rate="2" aria-pressed="false">2×</button>
+          </div>
+          <a class="save" href="videos/case-files.mp4" download>Save the file</a>
+        </div>
+        <details class="parts" open><summary>Jump to a part</summary><ol><li><button type="button" data-t="0.0" style="--c:#7DD3FC"><span class="t">0:00</span><span class="n">Start</span></button></li><li><button type="button" data-t="8.4" style="--c:#F472B6"><span class="t">0:08</span><span class="n">Case 1: The words will not come</span></button></li><li><button type="button" data-t="65.2" style="--c:#FDE047"><span class="t">1:05</span><span class="n">Case 2: The note she cannot read</span></button></li><li><button type="button" data-t="102.0" style="--c:#818CF8"><span class="t">1:42</span><span class="n">Case 3: Half a world</span></button></li><li><button type="button" data-t="149.5" style="--c:#FF5C5C"><span class="t">2:30</span><span class="n">Case 4: The arm that will not move</span></button></li><li><button type="button" data-t="203.5" style="--c:#34D399"><span class="t">3:24</span><span class="n">Case 5: The hand that shakes at rest</span></button></li><li><button type="button" data-t="237.3" style="--c:#FB7185"><span class="t">3:57</span><span class="n">Case 6: Burning, and never full</span></button></li><li><button type="button" data-t="274.9" style="--c:#FB923C"><span class="t">4:35</span><span class="n">Case 7: The crooked smile</span></button></li><li><button type="button" data-t="326.7" style="--c:#A78BFA"><span class="t">5:27</span><span class="n">Case 8: A new personality</span></button></li><li><button type="button" data-t="350.0" style="--c:#7DD3FC"><span class="t">5:50</span><span class="n">Recap begins</span></button></li><li><button type="button" data-t="356.3" style="--c:#7DD3FC"><span class="t">5:56</span><span class="n">Recap: the whole loop</span></button></li><li><button type="button" data-t="425.1" style="--c:#FF5C5C"><span class="t">7:05</span><span class="n">Recap: frontal lobe</span></button></li><li><button type="button" data-t="472.0" style="--c:#60A5FA"><span class="t">7:52</span><span class="n">Recap: parietal lobe</span></button></li><li><button type="button" data-t="514.8" style="--c:#4ADE80"><span class="t">8:35</span><span class="n">Recap: temporal and occipital lobes</span></button></li><li><button type="button" data-t="553.1" style="--c:#F472B6"><span class="t">9:13</span><span class="n">Recap: the language map</span></button></li><li><button type="button" data-t="577.7" style="--c:#E2E8F0"><span class="t">9:38</span><span class="n">Recap: deep structures</span></button></li><li><button type="button" data-t="637.3" style="--c:#FDBA74"><span class="t">10:37</span><span class="n">Recap: the motor pathway</span></button></li><li><button type="button" data-t="649.9" style="--c:#FB923C"><span class="t">10:50</span><span class="n">Recap: cranial nerves</span></button></li><li><button type="button" data-t="690.5" style="--c:#FDE047"><span class="t">11:30</span><span class="n">Recap: blood supply</span></button></li><li><button type="button" data-t="714.2" style="--c:#5EEAD4"><span class="t">11:54</span><span class="n">Recap: the wiring rules</span></button></li><li><button type="button" data-t="755.2" style="--c:#FDE68A"><span class="t">12:35</span><span class="n">Recap: one page</span></button></li></ol></details>
+      </div>
+  </section>
+
+  <section id="recap">
+    <h2>The recap by itself</h2>
+    <p class="about">Every region with its number, name, location, job and what is lost, then the wiring rules. <b>6 min 56 s</b>. Good for the night before.</p>
+    
+      <div class="player" data-video="recap">
+        <video controls playsinline preload="none" poster="img/recap.jpg" aria-label="The recap">
+          <source src="videos/recap.mp4" type="video/mp4">
+          Your browser cannot play this video. <a href="videos/recap.mp4">Open the file</a> instead.
+        </video>
+        <div class="tools">
+          <div class="speed" role="group" aria-label="Playback speed">
+            <button type="button" data-rate="1" aria-pressed="true">1×</button>
+            <button type="button" data-rate="1.25" aria-pressed="false">1.25×</button>
+            <button type="button" data-rate="1.5" aria-pressed="false">1.5×</button>
+            <button type="button" data-rate="2" aria-pressed="false">2×</button>
+          </div>
+          <a class="save" href="videos/recap.mp4" download>Save the file</a>
+        </div>
+        <details class="parts"><summary>Jump to a part</summary><ol><li><button type="button" data-t="0.0" style="--c:#7DD3FC"><span class="t">0:00</span><span class="n">Start</span></button></li><li><button type="button" data-t="6.3" style="--c:#7DD3FC"><span class="t">0:06</span><span class="n">The whole loop</span></button></li><li><button type="button" data-t="75.2" style="--c:#FF5C5C"><span class="t">1:15</span><span class="n">Frontal lobe</span></button></li><li><button type="button" data-t="122.0" style="--c:#60A5FA"><span class="t">2:02</span><span class="n">Parietal lobe</span></button></li><li><button type="button" data-t="164.9" style="--c:#4ADE80"><span class="t">2:45</span><span class="n">Temporal and occipital lobes</span></button></li><li><button type="button" data-t="203.1" style="--c:#F472B6"><span class="t">3:23</span><span class="n">The language map</span></button></li><li><button type="button" data-t="227.7" style="--c:#E2E8F0"><span class="t">3:48</span><span class="n">Deep structures</span></button></li><li><button type="button" data-t="287.3" style="--c:#FDBA74"><span class="t">4:47</span><span class="n">The motor pathway</span></button></li><li><button type="button" data-t="300.0" style="--c:#FB923C"><span class="t">5:00</span><span class="n">Cranial nerves</span></button></li><li><button type="button" data-t="340.5" style="--c:#FDE047"><span class="t">5:40</span><span class="n">Blood supply</span></button></li><li><button type="button" data-t="364.3" style="--c:#5EEAD4"><span class="t">6:04</span><span class="n">The wiring rules</span></button></li><li><button type="button" data-t="405.2" style="--c:#FDE68A"><span class="t">6:45</span><span class="n">One page</span></button></li></ol></details>
+      </div>
+  </section>
+
+  <section id="sheet">
+    <h2>One page to test yourself</h2>
+    <p class="about">Cover a column and name the rest.</p>
+    <figure>
+      <a href="img/one-page-sheet.png"><img src="img/one-page-sheet.png" width="1920" height="1080"
+        alt="Table of 29 structures with number, name, job and what is lost, next to a labeled map of the left hemisphere."></a>
+      <figcaption>Tap the picture to open it full size, then zoom in.</figcaption>
+    </figure>
+  </section>
+
+  <section id="more">
+    <h2>Two other ways through the same material</h2>
+    <p class="about">Both end with the same recap as Case Files.</p>
+
+    <h3>One Morning</h3>
+    <p class="about">Follow one signal from a ringing phone to a spoken reply, a text message and a reach for coffee. <b>13 min 21 s</b>.</p>
+    
+      <div class="player" data-video="one-morning">
+        <video controls playsinline preload="none" poster="img/one-morning.jpg" aria-label="One Morning">
+          <source src="videos/one-morning.mp4" type="video/mp4">
+          Your browser cannot play this video. <a href="videos/one-morning.mp4">Open the file</a> instead.
+        </video>
+        <div class="tools">
+          <div class="speed" role="group" aria-label="Playback speed">
+            <button type="button" data-rate="1" aria-pressed="true">1×</button>
+            <button type="button" data-rate="1.25" aria-pressed="false">1.25×</button>
+            <button type="button" data-rate="1.5" aria-pressed="false">1.5×</button>
+            <button type="button" data-rate="2" aria-pressed="false">2×</button>
+          </div>
+          <a class="save" href="videos/one-morning.mp4" download>Save the file</a>
+        </div>
+        <details class="parts"><summary>Jump to a part</summary><ol><li><button type="button" data-t="0.0" style="--c:#7DD3FC"><span class="t">0:00</span><span class="n">Start</span></button></li><li><button type="button" data-t="11.8" style="--c:#4ADE80"><span class="t">0:12</span><span class="n">7:00: A sound</span></button></li><li><button type="button" data-t="40.9" style="--c:#BEF264"><span class="t">0:41</span><span class="n">7:01: A voice</span></button></li><li><button type="button" data-t="62.2" style="--c:#F472B6"><span class="t">1:02</span><span class="n">7:01: The reply</span></button></li><li><button type="button" data-t="118.2" style="--c:#FDE047"><span class="t">1:58</span><span class="n">7:02: A text message</span></button></li><li><button type="button" data-t="168.0" style="--c:#A78BFA"><span class="t">2:48</span><span class="n">7:03: Coffee</span></button></li><li><button type="button" data-t="196.8" style="--c:#34D399"><span class="t">3:17</span><span class="n">7:03: The loop below</span></button></li><li><button type="button" data-t="257.2" style="--c:#60A5FA"><span class="t">4:17</span><span class="n">7:04: Hot!</span></button></li><li><button type="button" data-t="288.3" style="--c:#FB7185"><span class="t">4:48</span><span class="n">All morning: Behind the scenes</span></button></li><li><button type="button" data-t="313.5" style="--c:#FF5C5C"><span class="t">5:14</span><span class="n">Fuel</span></button></li><li><button type="button" data-t="344.8" style="--c:#E2E8F0"><span class="t">5:45</span><span class="n">Who talks, who doesn&#x27;t</span></button></li><li><button type="button" data-t="384.1" style="--c:#7DD3FC"><span class="t">6:24</span><span class="n">Recap begins</span></button></li><li><button type="button" data-t="390.4" style="--c:#7DD3FC"><span class="t">6:30</span><span class="n">Recap: the whole loop</span></button></li><li><button type="button" data-t="459.3" style="--c:#FF5C5C"><span class="t">7:39</span><span class="n">Recap: frontal lobe</span></button></li><li><button type="button" data-t="506.1" style="--c:#60A5FA"><span class="t">8:26</span><span class="n">Recap: parietal lobe</span></button></li><li><button type="button" data-t="549.0" style="--c:#4ADE80"><span class="t">9:09</span><span class="n">Recap: temporal and occipital lobes</span></button></li><li><button type="button" data-t="587.2" style="--c:#F472B6"><span class="t">9:47</span><span class="n">Recap: the language map</span></button></li><li><button type="button" data-t="611.8" style="--c:#E2E8F0"><span class="t">10:12</span><span class="n">Recap: deep structures</span></button></li><li><button type="button" data-t="671.5" style="--c:#FDBA74"><span class="t">11:12</span><span class="n">Recap: the motor pathway</span></button></li><li><button type="button" data-t="684.1" style="--c:#FB923C"><span class="t">11:24</span><span class="n">Recap: cranial nerves</span></button></li><li><button type="button" data-t="724.6" style="--c:#FDE047"><span class="t">12:05</span><span class="n">Recap: blood supply</span></button></li><li><button type="button" data-t="748.4" style="--c:#5EEAD4"><span class="t">12:28</span><span class="n">Recap: the wiring rules</span></button></li><li><button type="button" data-t="789.4" style="--c:#FDE68A"><span class="t">13:09</span><span class="n">Recap: one page</span></button></li></ol></details>
+      </div>
+
+    <h3>The Newsroom</h3>
+    <p class="about">The brain as a newsroom: who reports to whom, and who has no direct line. <b>12 min 03 s</b>.</p>
+    
+      <div class="player" data-video="the-newsroom">
+        <video controls playsinline preload="none" poster="img/the-newsroom.jpg" aria-label="The Newsroom">
+          <source src="videos/the-newsroom.mp4" type="video/mp4">
+          Your browser cannot play this video. <a href="videos/the-newsroom.mp4">Open the file</a> instead.
+        </video>
+        <div class="tools">
+          <div class="speed" role="group" aria-label="Playback speed">
+            <button type="button" data-rate="1" aria-pressed="true">1×</button>
+            <button type="button" data-rate="1.25" aria-pressed="false">1.25×</button>
+            <button type="button" data-rate="1.5" aria-pressed="false">1.5×</button>
+            <button type="button" data-rate="2" aria-pressed="false">2×</button>
+          </div>
+          <a class="save" href="videos/the-newsroom.mp4" download>Save the file</a>
+        </div>
+        <details class="parts"><summary>Jump to a part</summary><ol><li><button type="button" data-t="0.0" style="--c:#7DD3FC"><span class="t">0:00</span><span class="n">Start</span></button></li><li><button type="button" data-t="10.2" style="--c:#E2E8F0"><span class="t">0:10</span><span class="n">The mail room</span></button></li><li><button type="button" data-t="31.4" style="--c:#FDE047"><span class="t">0:31</span><span class="n">The reporters</span></button></li><li><button type="button" data-t="58.0" style="--c:#EAB308"><span class="t">0:58</span><span class="n">The editors</span></button></li><li><button type="button" data-t="83.4" style="--c:#BEF264"><span class="t">1:23</span><span class="n">The language desk</span></button></li><li><button type="button" data-t="125.5" style="--c:#A78BFA"><span class="t">2:06</span><span class="n">The editor-in-chief</span></button></li><li><button type="button" data-t="159.0" style="--c:#34D399"><span class="t">2:39</span><span class="n">The proofreaders</span></button></li><li><button type="button" data-t="191.6" style="--c:#FF5C5C"><span class="t">3:12</span><span class="n">The trucks</span></button></li><li><button type="button" data-t="230.1" style="--c:#FB923C"><span class="t">3:50</span><span class="n">The last-mile drivers</span></button></li><li><button type="button" data-t="242.7" style="--c:#FB7185"><span class="t">4:03</span><span class="n">The building manager</span></button></li><li><button type="button" data-t="260.6" style="--c:#FF5C5C"><span class="t">4:21</span><span class="n">The water mains</span></button></li><li><button type="button" data-t="285.9" style="--c:#E2E8F0"><span class="t">4:46</span><span class="n">Two buildings, one skybridge</span></button></li><li><button type="button" data-t="306.7" style="--c:#7DD3FC"><span class="t">5:07</span><span class="n">Recap begins</span></button></li><li><button type="button" data-t="313.0" style="--c:#7DD3FC"><span class="t">5:13</span><span class="n">Recap: the whole loop</span></button></li><li><button type="button" data-t="381.8" style="--c:#FF5C5C"><span class="t">6:22</span><span class="n">Recap: frontal lobe</span></button></li><li><button type="button" data-t="428.7" style="--c:#60A5FA"><span class="t">7:09</span><span class="n">Recap: parietal lobe</span></button></li><li><button type="button" data-t="471.5" style="--c:#4ADE80"><span class="t">7:52</span><span class="n">Recap: temporal and occipital lobes</span></button></li><li><button type="button" data-t="509.8" style="--c:#F472B6"><span class="t">8:30</span><span class="n">Recap: the language map</span></button></li><li><button type="button" data-t="534.4" style="--c:#E2E8F0"><span class="t">8:54</span><span class="n">Recap: deep structures</span></button></li><li><button type="button" data-t="594.0" style="--c:#FDBA74"><span class="t">9:54</span><span class="n">Recap: the motor pathway</span></button></li><li><button type="button" data-t="606.6" style="--c:#FB923C"><span class="t">10:07</span><span class="n">Recap: cranial nerves</span></button></li><li><button type="button" data-t="647.2" style="--c:#FDE047"><span class="t">10:47</span><span class="n">Recap: blood supply</span></button></li><li><button type="button" data-t="670.9" style="--c:#5EEAD4"><span class="t">11:11</span><span class="n">Recap: the wiring rules</span></button></li><li><button type="button" data-t="711.9" style="--c:#FDE68A"><span class="t">11:52</span><span class="n">Recap: one page</span></button></li></ol></details>
+      </div>
+  </section>
+
+  <div class="notes">
+    <p>The narration is a computer voice. If a term sounds odd, go by the caption.</p>
+    <p>The facts follow the standard textbook account of each region. Where your lecture slides differ, go with the slides.</p>
+    <p>Not covered here: stroke types, blood flow control, and labeling the arteries.</p>
+  </div>
+</main>
+<script>
+(function () {
+  var players = Array.prototype.slice.call(document.querySelectorAll(".player"));
+  players.forEach(function (box) {
+    var video = box.querySelector("video");
+    var parts = Array.prototype.slice.call(box.querySelectorAll(".parts button"));
+    var times = parts.map(function (b) { return parseFloat(b.dataset.t); });
+
+    function seek(t) {
+      var go = function () { video.currentTime = t; var p = video.play(); if (p && p.catch) p.catch(function () {}); };
+      if (video.readyState >= 1) go();
+      else { video.addEventListener("loadedmetadata", go, { once: true }); video.load(); }
+    }
+    parts.forEach(function (b, i) { b.addEventListener("click", function () { seek(times[i] + 0.05); }); });
+
+    video.addEventListener("timeupdate", function () {
+      var now = -1;
+      for (var i = 0; i < times.length; i++) if (video.currentTime >= times[i]) now = i;
+      parts.forEach(function (b, i) { b.classList.toggle("now", i === now); });
+    });
+    video.addEventListener("play", function () {
+      players.forEach(function (other) { var v = other.querySelector("video"); if (v !== video) v.pause(); });
+    });
+
+    var rate = 1;
+    Array.prototype.forEach.call(box.querySelectorAll(".speed button"), function (b) {
+      b.addEventListener("click", function () {
+        rate = parseFloat(b.dataset.rate); video.playbackRate = rate;
+        Array.prototype.forEach.call(box.querySelectorAll(".speed button"), function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
+      });
+    });
+    video.addEventListener("loadedmetadata", function () { video.playbackRate = rate; });
+    video.addEventListener("play", function () { video.playbackRate = rate; });
+  });
+})();
+</script>
+</body>
+</html>
